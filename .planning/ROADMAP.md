@@ -36,7 +36,10 @@
   3. Navigating to any protected route without a session redirects to /login
   4. Every page shares the persistent sidebar with correct dark theme (#0A0A0F background, #FF4D6D coral accent)
   5. Display font and body font pairing is applied consistently across the shell
-**Plans**: TBD
+**Plans:** 2 plans
+Plans:
+- [ ] 01-01-PLAN.md — Scaffold Next.js 14, install pinned dependencies, wire three Supabase clients, implement middleware auth guard
+- [ ] 01-02-PLAN.md — Login page, dashboard route group, persistent Sidebar component, dark editorial theme rendering
 **UI hint**: yes
 
 ### Phase 2: Database & Accounts
@@ -165,7 +168,7 @@
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation | 0/? | Not started | - |
+| 1. Foundation | 0/2 | Planned | - |
 | 2. Database & Accounts | 0/? | Not started | - |
 | 3. Pipeline — Apify Scraping | 0/? | Not started | - |
 | 4. Pipeline — Claude Analysis | 0/? | Not started | - |
