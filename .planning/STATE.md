@@ -1,3 +1,17 @@
+---
+gsd_state_version: 1.0
+milestone: v1.0
+milestone_name: milestone
+status: unknown
+last_updated: "2026-05-22T00:57:15.086Z"
+progress:
+  total_phases: 10
+  completed_phases: 0
+  total_plans: 2
+  completed_plans: 0
+  percent: 0
+---
+
 # Project State: TikTok Co-Pilot
 
 **Last updated:** 2026-05-21
@@ -23,6 +37,7 @@
 | Milestone | v1 MVP |
 
 **Progress bar:**
+
 ```
 Phase:  [1]  [2]  [3]  [4]  [5]  [6]  [7]  [8]  [9]  [10]
         [*]  [ ]  [ ]  [ ]  [ ]  [ ]  [ ]  [ ]  [ ]  [ ]
@@ -59,23 +74,27 @@ Phase:  [1]  [2]  [3]  [4]  [5]  [6]  [7]  [8]  [9]  [10]
 ## Accumulated Context
 
 ### Critical Constraints
+
 - Vercel Hobby plan: 10s function timeout — pipeline trigger must fan out across multiple API calls, not a single long-running function
 - One Claude API call per night — all intelligence is batch, never real-time from frontend
 - Single user app — no multi-tenancy, no team features
 - No mock data — empty states with helpful instructions instead
 
 ### Architecture Notes
+
 - RSC-first: dashboard pages are server components reading Supabase directly
 - Client islands only for: charts (recharts), pipeline trigger button, login form
 - Upsert by tiktok_video_id for pipeline idempotency
 - `lib/pipeline.ts` with named steps: scrapeOwn → scrapeCompetitors → analyze → writeBriefing → writeScripts
 
 ### Phase Dependencies
+
 - Phases 6, 7, 8, 9 all depend on Phase 5 (pipeline must have run at least once)
 - Phase 10 (polish) depends on all content phases (6, 7, 8, 9) being feature-complete
 - Phase 2 establishes the full DB schema — nothing else can be built without it
 
 ### Open Questions
+
 1. Apify actor IDs — confirm `clockworks/tiktok-scraper` is still active in her account
 2. Does she track revenue/commissions? (Informs v2 priority)
 
