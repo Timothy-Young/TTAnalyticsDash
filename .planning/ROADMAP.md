@@ -54,8 +54,8 @@ Plans:
   4. All required tables (accounts, videos, products, briefings, scripts, pipeline_runs) exist with correct schema in Supabase
 **Plans:** 2 plans
 Plans:
-- [ ] 02-01-PLAN.md — Database schema migration (all 7 tables + RLS + indexes)
-- [ ] 02-02-PLAN.md — Account management UI (Settings page with add/toggle/delete)
+- [x] 02-01-PLAN.md — Database schema migration (all 7 tables + RLS + indexes)
+- [x] 02-02-PLAN.md — Account management UI (Settings page with add/toggle/delete)
 
 ### Phase 3: Pipeline — Apify Scraping
 **Goal**: The pipeline reliably scrapes own and competitor videos and persists validated results to the database
