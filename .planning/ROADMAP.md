@@ -52,7 +52,10 @@ Plans:
   2. User can toggle an account active or inactive
   3. User can remove an account from the list
   4. All required tables (accounts, videos, products, briefings, scripts, pipeline_runs) exist with correct schema in Supabase
-**Plans**: TBD
+**Plans:** 2 plans
+Plans:
+- [ ] 02-01-PLAN.md — Database schema migration (all 7 tables + RLS + indexes)
+- [ ] 02-02-PLAN.md — Account management UI (Settings page with add/toggle/delete)
 
 ### Phase 3: Pipeline — Apify Scraping
 **Goal**: The pipeline reliably scrapes own and competitor videos and persists validated results to the database
@@ -169,7 +172,7 @@ Plans:
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Foundation | 0/2 | Planned | - |
-| 2. Database & Accounts | 0/? | Not started | - |
+| 2. Database & Accounts | 0/2 | Planned | - |
 | 3. Pipeline — Apify Scraping | 0/? | Not started | - |
 | 4. Pipeline — Claude Analysis | 0/? | Not started | - |
 | 5. Pipeline Trigger & Status | 0/? | Not started | - |
