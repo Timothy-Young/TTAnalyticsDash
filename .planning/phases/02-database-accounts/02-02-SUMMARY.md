@@ -144,9 +144,12 @@ None — all components are fully wired to Server Actions and real Supabase data
 
 None — no new trust boundaries introduced beyond those in the plan's threat model.
 
-## Checkpoint Outcome
+## Checkpoint Required
 
-Task 4 was a `checkpoint:human-verify`. The user approved verification on 2026-05-22 — all account management features (add, toggle, delete) confirmed working end-to-end.
+Task 4 is a `checkpoint:human-verify` — end-to-end smoke test requiring:
+1. Navigate to http://localhost:3000/settings
+2. Add account, toggle active, remove account
+3. Verify Supabase Dashboard shows correct state
 
 ## Self-Check: PASSED
 
