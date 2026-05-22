@@ -110,13 +110,56 @@
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| (Populated during roadmap creation) | | |
+| AUTH-01 | Phase 1 — Foundation | Pending |
+| AUTH-02 | Phase 1 — Foundation | Pending |
+| AUTH-03 | Phase 1 — Foundation | Pending |
+| DSGN-01 | Phase 1 — Foundation | Pending |
+| DSGN-02 | Phase 1 — Foundation | Pending |
+| DSGN-05 | Phase 1 — Foundation | Pending |
+| SETT-01 | Phase 2 — Database & Accounts | Pending |
+| PIPE-02 | Phase 3 — Pipeline Apify Scraping | Pending |
+| PIPE-03 | Phase 3 — Pipeline Apify Scraping | Pending |
+| PIPE-08 | Phase 3 — Pipeline Apify Scraping | Pending |
+| PIPE-09 | Phase 3 — Pipeline Apify Scraping | Pending |
+| PIPE-04 | Phase 4 — Pipeline Claude Analysis | Pending |
+| PIPE-05 | Phase 4 — Pipeline Claude Analysis | Pending |
+| PIPE-06 | Phase 4 — Pipeline Claude Analysis | Pending |
+| PIPE-07 | Phase 4 — Pipeline Claude Analysis | Pending |
+| PIPE-01 | Phase 5 — Pipeline Trigger & Status | Pending |
+| SETT-02 | Phase 5 — Pipeline Trigger & Status | Pending |
+| SETT-03 | Phase 5 — Pipeline Trigger & Status | Pending |
+| BREF-01 | Phase 6 — Morning Briefing | Pending |
+| BREF-02 | Phase 6 — Morning Briefing | Pending |
+| BREF-03 | Phase 6 — Morning Briefing | Pending |
+| BREF-04 | Phase 6 — Morning Briefing | Pending |
+| BREF-05 | Phase 6 — Morning Briefing | Pending |
+| BREF-06 | Phase 6 — Morning Briefing | Pending |
+| BREF-07 | Phase 6 — Morning Briefing | Pending |
+| DASH-01 | Phase 7 — Channel Dashboard | Pending |
+| DASH-02 | Phase 7 — Channel Dashboard | Pending |
+| DASH-03 | Phase 7 — Channel Dashboard | Pending |
+| DASH-04 | Phase 7 — Channel Dashboard | Pending |
+| DASH-05 | Phase 7 — Channel Dashboard | Pending |
+| DASH-06 | Phase 7 — Channel Dashboard | Pending |
+| DASH-07 | Phase 7 — Channel Dashboard | Pending |
+| PROD-01 | Phase 8 — Products & Scripts | Pending |
+| PROD-02 | Phase 8 — Products & Scripts | Pending |
+| PROD-03 | Phase 8 — Products & Scripts | Pending |
+| PROD-04 | Phase 8 — Products & Scripts | Pending |
+| PROD-05 | Phase 8 — Products & Scripts | Pending |
+| PROD-06 | Phase 8 — Products & Scripts | Pending |
+| RSCH-01 | Phase 9 — Research | Pending |
+| RSCH-02 | Phase 9 — Research | Pending |
+| RSCH-03 | Phase 9 — Research | Pending |
+| DSGN-03 | Phase 10 — Polish & Mobile | Pending |
+| DSGN-04 | Phase 10 — Polish & Mobile | Pending |
+| DSGN-06 | Phase 10 — Polish & Mobile | Pending |
 
 **Coverage:**
 - v1 requirements: 37 total
-- Mapped to phases: 0
-- Unmapped: 37
+- Mapped to phases: 37
+- Unmapped: 0
 
 ---
 *Requirements defined: 2026-05-21*
-*Last updated: 2026-05-21 after initial definition*
+*Last updated: 2026-05-21 after roadmap creation — traceability populated*
