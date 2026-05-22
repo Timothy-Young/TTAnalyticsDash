@@ -38,8 +38,8 @@
   5. Display font and body font pairing is applied consistently across the shell
 **Plans:** 2 plans
 Plans:
-- [ ] 01-01-PLAN.md — Scaffold Next.js 14, install pinned dependencies, wire three Supabase clients, implement middleware auth guard
-- [ ] 01-02-PLAN.md — Login page, dashboard route group, persistent Sidebar component, dark editorial theme rendering
+- [x] 01-01-PLAN.md — Scaffold Next.js 14, install pinned dependencies, wire three Supabase clients, implement middleware auth guard
+- [x] 01-02-PLAN.md — Login page, dashboard route group, persistent Sidebar component, dark editorial theme rendering
 **UI hint**: yes
 
 ### Phase 2: Database & Accounts
