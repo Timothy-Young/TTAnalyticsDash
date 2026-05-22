@@ -3,9 +3,9 @@
 import { useState, useMemo } from 'react'
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import { Badge } from '@/components/ui/badge'
-import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
+import { Tabs, TabsList, TabsTrigger } from '@/components/ui/tabs'
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table'
-import { ExternalLink, Eye, Heart, Activity, Search, TrendingUp, Clock, Hash } from 'lucide-react'
+import { ExternalLink, Activity, Search, TrendingUp, Clock, Hash } from 'lucide-react'
 import type { Product, CompetitorVideo } from '@/types/database'
 
 function fmt(n: number): string {
