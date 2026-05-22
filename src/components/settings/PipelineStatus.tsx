@@ -23,7 +23,7 @@ export function PipelineStatus({ lastRun }: { lastRun: PipelineRun | null }) {
         setError(body.error || 'Pipeline failed')
         return
       }
-      const statusRes = await fetch('/api/pipeline')
+      const statusRes = await fetch('/api/pipeline/status')
       const { lastRun: updated } = await statusRes.json()
       setCurrentRun(updated)
     } catch (e) {

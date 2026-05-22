@@ -26,8 +26,8 @@ export function AddProductDialog() {
 
   return (
     <Dialog open={open} onOpenChange={setOpen}>
-      <DialogTrigger asChild>
-        <Button size="sm"><Plus className="h-4 w-4 mr-2" /> Add Product</Button>
+      <DialogTrigger render={<Button size="sm" />}>
+        <Plus className="h-4 w-4 mr-2" /> Add Product
       </DialogTrigger>
       <DialogContent>
         <DialogHeader>

@@ -7,7 +7,7 @@ export const ApifyVideoSchema = z.object({
   videoMeta: z.object({
     coverUrl: z.string().optional().default(''),
     duration: z.number().optional().default(0),
-  }).optional().default({}),
+  }).optional().default(() => ({ coverUrl: '', duration: 0 })),
   diggCount: z.number().optional().default(0),
   playCount: z.number().optional().default(0),
   commentCount: z.number().optional().default(0),
@@ -15,7 +15,7 @@ export const ApifyVideoSchema = z.object({
   createTimeISO: z.string().optional(),
   authorMeta: z.object({
     name: z.string().optional().default(''),
-  }).optional().default({}),
+  }).optional().default(() => ({ name: '' })),
 })
 
 export type ApifyVideo = z.infer<typeof ApifyVideoSchema>
@@ -27,7 +27,7 @@ export const ApifyHashtagVideoSchema = z.object({
   videoMeta: z.object({
     coverUrl: z.string().optional().default(''),
     duration: z.number().optional().default(0),
-  }).optional().default({}),
+  }).optional().default(() => ({ coverUrl: '', duration: 0 })),
   diggCount: z.number().optional().default(0),
   playCount: z.number().optional().default(0),
   commentCount: z.number().optional().default(0),
@@ -35,7 +35,7 @@ export const ApifyHashtagVideoSchema = z.object({
   createTimeISO: z.string().optional(),
   authorMeta: z.object({
     name: z.string().optional().default(''),
-  }).optional().default({}),
+  }).optional().default(() => ({ name: '' })),
 })
 
 export type ApifyHashtagVideo = z.infer<typeof ApifyHashtagVideoSchema>

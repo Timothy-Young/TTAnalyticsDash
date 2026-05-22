@@ -55,7 +55,7 @@ export function ChannelView({ accounts, videos }: { accounts: TikTokAccount[]; v
       <div className="flex items-center justify-between">
         <h1 className="font-display font-bold text-2xl text-foreground">Channel</h1>
         {accounts.length > 1 && (
-          <Select value={selectedAccount} onValueChange={setSelectedAccount}>
+          <Select value={selectedAccount} onValueChange={(v) => setSelectedAccount(v ?? 'all')}>
             <SelectTrigger className="w-48">
               <SelectValue placeholder="All accounts" />
             </SelectTrigger>

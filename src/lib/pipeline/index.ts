@@ -16,6 +16,7 @@ export async function runPipeline(): Promise<{ runId: string; status: 'success' 
     throw new Error(`Failed to create pipeline run: ${createError?.message}`)
   }
 
+  const runId = run.id
   const allLogs: StepLog[] = []
 
   async function updateLogs(newLogs: StepLog[]) {
@@ -23,7 +24,7 @@ export async function runPipeline(): Promise<{ runId: string; status: 'success' 
     await supabase
       .from('pipeline_runs')
       .update({ steps_log: allLogs })
-      .eq('id', run.id)
+      .eq('id', runId)
   }
 
   try {
@@ -42,11 +43,11 @@ export async function runPipeline(): Promise<{ runId: string; status: 'success' 
           error_message: 'Scraping had errors — skipping analysis',
           completed_at: new Date().toISOString(),
         })
-        .eq('id', run.id)
-      return { runId: run.id, status: 'error' }
+        .eq('id', runId)
+      return { runId, status: 'error' }
     }
 
-    const analyzeLogs = await analyzeWithClaude(run.id)
+    const analyzeLogs = await analyzeWithClaude(runId)
     await updateLogs(analyzeLogs)
 
     const analyzeHasErrors = analyzeLogs.some(l => l.status === 'error')
@@ -58,9 +59,9 @@ export async function runPipeline(): Promise<{ runId: string; status: 'success' 
         error_message: analyzeHasErrors ? 'Analysis step had errors' : null,
         completed_at: new Date().toISOString(),
       })
-      .eq('id', run.id)
+      .eq('id', runId)
 
-    return { runId: run.id, status: analyzeHasErrors ? 'error' : 'success' }
+    return { runId, status: analyzeHasErrors ? 'error' : 'success' }
   } catch (e) {
     const msg = e instanceof Error ? e.message : String(e)
     allLogs.push({ step: 'pipeline', status: 'error', message: msg, timestamp: new Date().toISOString() })
@@ -73,8 +74,8 @@ export async function runPipeline(): Promise<{ runId: string; status: 'success' 
         steps_log: allLogs,
         completed_at: new Date().toISOString(),
       })
-      .eq('id', run.id)
+      .eq('id', runId)
 
-    return { runId: run.id, status: 'error' }
+    return { runId, status: 'error' }
   }
 }
